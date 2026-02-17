@@ -1,0 +1,123 @@
+
+/* Estilos generales */
+
+body {
+    background-color: #E7E5E5; /* Color hexadecimal */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente legible y moderna */
+}
+
+/* Estilos para el header, main y footer */
+
+#header{
+    display: grid;
+    grid-template-columns: 20% 80%;
+    background-color: #ADC7DD;
+    gap: 10px; /* Espacio entre columnas */
+    margin: 10px;
+    box-shadow: 10px 6px 10px rgba(0, 0, 0, 0.23);
+}
+
+#main{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 20px;
+    margin: 10px 35px 10px 20px;
+}
+
+#footer{
+    text-align: center;
+    background-color: #daad8d;
+    margin: 10px;
+    box-shadow: 10px 6px 10px rgba(0, 0, 0, 0.23);
+    margin-bottom: 20px;
+}
+
+/* Contenedores principales */
+
+.main-containers{
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Contenedores para la info de los médicos */
+
+.med-containers{
+    display: grid;
+    grid-template-rows: 70% 30%;
+    padding: 20px 20px 40px ;
+    border-radius: 10px;
+    /*margin: 10px;*/
+    box-shadow: 10px 6px 10px rgba(0, 0, 0, 0.23);
+    border: 1px solid #CCCCCC; /* Uso de border */
+
+}
+
+/* Clases para alinear los textos con la info de los médicos */
+
+.right-text{
+    text-align: right;
+    background-color: #C086C0;
+}
+
+.center-text{
+    text-align: center;
+    background-color:  #C0B586;
+}
+
+.left-text{
+    background-color:  #9386C0;
+}
+
+/* Selector de agrupación */
+
+h1, h2, h3 {
+    color: #000000;
+}
+
+/* Estilos para las imágenes y el logo */
+
+.iconos{
+    width: 70px;
+    height: 70px;
+}
+
+#logo-clinica{
+    display: flex;
+    align-items: center; /* Centra verticalmente */
+    justify-content: center; /* Centra horizontalmente */
+}
+
+.fotos-perfil{
+    display: flex;
+    flex-direction: column; /* Esto pone el botón debajo */ 
+    align-items: center; /* Esto centra el contenido horizontalmente */
+}
+
+#titulo{
+    text-align: center;
+}
+
+/* Estilos para los botones */
+button{
+    background-color: rgb(48, 113, 233);
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+    border: none;
+    font-size: medium;
+    transition: background-color 0.4s ease;
+}
+
+button:hover{
+    background-color: rgb(30, 90, 200); 
+    cursor: pointer;
+}
+
+/* Justificación del texto del footer */
+
+#footer p {
+    text-align: justify;
+    text-justify: inter-word;
+    padding: 0px 30px;
+}
+
